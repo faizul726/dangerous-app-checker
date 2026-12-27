@@ -7,6 +7,13 @@ An Android app you can use to find apps that has/requests sensitive permissions.
 > This app only helps you find suspicious apps. It is NOT a true determiner of security and may not be able to detect all apps reliably.  
 > So, please practice basic online safety and make sure to check other things on your device as well.
 
+> [!NOTE]
+> The screenshot here is not from the final app. I made the checks lenient during development so I can demonstrate all 3 safety colors.
+> 
+> Currently the app will mark any app installed from Google Play as green regardless of what permissions it requests. For apps from other sources it will be marked as red if app has accessibility or device admin permission granted. Anything else will be marked as yellow.
+> 
+> Main functionality is inside [Functions.kt](app/src/main/java/dev/faizul726/dangerousappchecker/Functions.kt) 
+
 ## Download
 Check [releases](https://github.com/faizul726/dangerous-app-checker/releases/latest) for APK file. App is signed by my own private signature.
 
